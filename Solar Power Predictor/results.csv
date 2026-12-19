@@ -1,4 +1,0 @@
-model,MAE,RMSE,R2
-Persistence (tomorrow = today),0.595,0.781,0.574
-Linear Regression,0.56,0.714,0.644
-Random Forest,0.558,0.702,0.655
